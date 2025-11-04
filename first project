@@ -1,0 +1,56 @@
+rnb_points = 0
+classical_points = 0
+rap_points = 0
+genre = input("What music genre do you like most? Choose rnb, classical, or rap:").lower()
+
+if genre == "rnb":
+    rnb_points += 1
+elif genre == "classical":
+    classical_points += 1
+elif genre == "rap":
+    rap_points += 1
+else:
+    print("Please enter an option listed: rnb, classical or rap.")
+
+mood = input("What mood do you prefer in music? Choose chill, energetic, or sad:").lower()
+
+if mood == "chill":
+    rnb_points += 1
+elif mood == "energetic":
+    rap_points += 1
+elif mood == "sad":
+    classical_points += 1
+else:
+    print("Please enter a option listed: chill, energetic, or sad.")
+
+instrument = input("Which instrument do you enjoy the most? Choose piano, drums, or vocals:").lower()
+
+if instrument == "piano":
+    classical_points += 1
+elif instrument == "drums":
+    rap_points += 1
+elif instrument == "vocals":
+    rnb_points += 1
+else:
+    print("Please enter an instrument listed: piano, drums, or vocals.")
+
+time = input("When do you usually listen to music? Choose studying, relaxing, or parties:").lower()
+
+if time == "studying":
+    classical_points += 1
+elif time == "relaxing":
+    rnb_points += 1
+elif time == "parties":
+    rap_points +=1
+else:
+    print("Please enter a time listed: studying, relaxing, or parties.")
+
+print("--- Music Personality Result ---")
+if rnb_points > classical_points and rnb_points > rap_points:
+    print("You're an RNB music lover!")
+elif classical_points > rnb_points and classical_points > rap_points:
+    print("You're a Classical music lover!")
+elif rap_points > rnb_points and rap_points > classical_points:
+    print("You're a Rap music fan!")
+else:
+    print("You have a mixed music taste!")
